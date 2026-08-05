@@ -136,8 +136,8 @@
                     "name": "Fxes Client",
                     "type": "FabricMod",
                     "artifact": {
-                        "size": 9657421,
-                        "MD5": "76a6761c1eed5b13723e776e26708df7",
+                        "size": 9657366,
+                        "MD5": "96025101a462ef738c34c6c6ac81ea43",
                         "url": "https://raw.githubusercontent.com/onurege3467/fxes-launcher/main/distro/files/FxesClient-3.2.1-fxes.1%2B1.21.11.jar"
                     }
                 },
